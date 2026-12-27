@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.pytest_cache/
+
+# Kişisel veri: yüz vektörleri ve giriş kayıtları
+data/
+
+# scripts/download_models.py ile iner
+models/

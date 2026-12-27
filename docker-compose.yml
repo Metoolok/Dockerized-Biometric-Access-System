@@ -1,0 +1,15 @@
+services:
+  face-system:
+    build: .
+    container_name: biometric_system
+    # Kamera
+    devices:
+      - "/dev/video0:/dev/video0"
+    volumes:
+      # Veritabanı ve kayıtlar konteyner silinse de kalır
+      - ./data:/app/data
+      # OpenCV penceresini Linux masaüstünde göstermek için
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    environment:
+      - DISPLAY=${DISPLAY}
+    network_mode: "host"
